@@ -4,3 +4,4 @@
 hello.py
 *.txt
 *.env
+*.safetensors
